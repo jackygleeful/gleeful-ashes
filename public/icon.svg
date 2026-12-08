@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#221917" />
+      <stop offset="60%" stop-color="#11141E" />
+      <stop offset="100%" stop-color="#090B10" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE39D" />
+      <stop offset="50%" stop-color="#D4A359" />
+      <stop offset="100%" stop-color="#9A6826" />
+    </linearGradient>
+    <linearGradient id="flame" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#E85A24" />
+      <stop offset="55%" stop-color="#F5B942" />
+      <stop offset="100%" stop-color="#FFF2C2" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#gold)" stroke-width="10" opacity="0.85" />
+  <circle cx="256" cy="256" r="176" fill="none" stroke="#D4A359" stroke-width="2" opacity="0.35" />
+  <!-- Dragon wings silhouette -->
+  <path d="M256 322 C188 296 132 248 112 178 C148 194 184 212 208 236 C192 198 188 158 206 124 C222 158 238 192 256 220 C274 192 290 158 306 124 C324 158 320 198 304 236 C328 212 364 194 400 178 C380 248 324 296 256 322 Z" fill="url(#gold)" opacity="0.92" />
+  <!-- Central Last Flame & Aetherion Blade -->
+  <path d="M256 108 C288 164 312 208 302 264 C295 304 275 330 256 352 C237 330 217 304 210 264 C200 208 224 164 256 108 Z" fill="url(#flame)" />
+  <polygon points="256,144 267,316 256,374 245,316" fill="#0D1018" />
+  <polygon points="256,158 263,310 256,356 249,310" fill="#F8E9C4" />
+  <rect x="218" y="328" width="76" height="12" rx="4" fill="url(#gold)" />
+  <rect x="250" y="340" width="12" height="44" rx="4" fill="url(#gold)" />
+  <circle cx="256" cy="390" r="10" fill="#F5B942" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Gleeful Ashes: The Last Flame of Eldoria",
+  "description": "An epic 3D open-world fantasy action-adventure RPG set across the five kingdoms of Eldoria, based on the novel by Jacky Gleeful.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
